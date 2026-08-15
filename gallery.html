@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blue Hour Coffee Roasters - Gallery</title>
+    <meta name="description" content="Photographs and a short film from a working morning at Blue Hour.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..700&family=Inter:wght@400;500;600&family=Space+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+</head>
+<body>
+<header class="site-header">
+        <div class="header-inner">
+           <a class="brand" href="index.html" aria-label="Blue Hour Coffee Roasters — home">
+      <svg viewBox="0 0 220 48" width="220" height="48" role="img" aria-hidden="true" focusable="false">
+        <path d="M4 38 C 24 38, 34 30, 46 18 S 64 6, 82 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="82" cy="6" r="4" fill="currentColor"/>
+        <text x="96" y="22" font-family="Fraunces, Georgia, serif" font-size="20" font-weight="600" fill="currentColor">Blue Hour</text>
+        <text x="96" y="39" font-family="Space Mono, monospace" font-size="10" letter-spacing="2" fill="currentColor">COFFEE ROASTERS</text>
+      </svg>
+    </a>
+            <button aria-expanded="false" aria-controls="main-nav" id="nav-toggle" class="nav-toggle">
+                Menu
+            </button>
+            <nav id="main-nav" class="main-nav" aria-label="Main Navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">Our Story</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+                    <li><a href="reviews.html">Reviews</a></li>
+                    <li><a href="contact.html">Visit Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+<main id="main-content">
+  <section class="section container" aria-labelledby="gallery-title">
+    <div class="section-header">
+      <span class="section-label">04:00 to 15:00</span>
+      <h1 id="gallery-title">A morning, in order</h1>
+      <p class="lede" style="max-width: 45rem; margin-bottom: var(--space-xl);">All photographs and the film below were made in our own shop for this website. Select any image to open it larger; use the arrow keys to move between them and Escape to close.</p>
+    </div>
+
+    <div class="gallery-video-wrapper" style="margin-bottom: var(--space-xl);">
+      <h2 id="film-h" style="margin-bottom: var(--space-md); border-bottom: 2px solid var(--ink); padding-bottom: var(--space-xs);">The room at blue hour</h2>
+      <figure class="video-figure" style="margin: 0;">
+        <video controls muted playsinline preload="none" poster="assets/video/70e82f62-3939-4c21-b89d-b4eda6a0d5a1" style="width: 100%; max-height: 75vh; object-fit: cover;">
+          <source src="assets/video/70e82f62-3939-4c21-b89d-b4eda6a0d5a1" type="video/mp4">
+          <p>Your browser cannot play this video. It is a twelve-second silent clip of the roastery interior before sunrise, with the drum roaster lit and the street dark outside.</p>
+        </video>
+        <figcaption style="font-family: var(--font-body); font-size: var(--text-small); color: rgba(28,23,18,0.7); margin-top: var(--space-xs);">Twelve seconds, silent, filmed at 5:04am on a Tuesday from the end of the counter. No audio track is present.</figcaption>
+      </figure>
+    </div>
+
+    <div class="gallery-photos" style="margin-bottom: var(--space-xl);">
+      <h2 id="thumbs-h" style="margin-bottom: var(--space-md); border-bottom: 2px solid var(--ink); padding-bottom: var(--space-xs);">Photographs</h2>
+      <ul class="gallery-grid">
+        <li>
+          <button class="gallery-thumb" type="button" data-full="assets/img/hero.jpg" data-caption="05:02 — the drum comes up to charge temperature.">
+            <img src="assets/img/hero.jpg" alt="The roastery before sunrise, drum roaster lit and the street dark through the window." loading="lazy">
+            <span class="visually-hidden">Open larger image</span>
+          </button>
+        </li>
+        <li>
+          <button class="gallery-thumb" type="button" data-full="assets/img/roast.jpeg" data-caption="05:41 — drop. Nine kilos of Nyamasheke into the tray.">
+            <img src="assets/img/roast.jpeg" alt="Green coffee beans falling from the drum into the cooling tray." loading="lazy">
+            <span class="visually-hidden">Open larger image</span>
+          </button>
+        </li>
+        <li>
+          <button class="gallery-thumb" type="button" data-full="assets/img/gim1.jpeg" data-caption="00:20 — shaping the overnight loaves.">
+            <img src="assets/img/gim1.jpeg" alt="A baker's hands settling a floured round of sourdough on a steel bench." loading="lazy">
+            <span class="visually-hidden">Open larger image</span>
+          </button>
+        </li>
+        <li>
+          <button class="gallery-thumb" type="button" data-full="assets/img/gim2.jpeg" data-caption="07:35 — the pass, mid-rush.">
+            <img src="assets/img/gim2.jpeg" alt="Plates of eggs and toast lined up on the pass under heat lamps." loading="lazy">
+            <span class="visually-hidden">Open larger image</span>
+          </button>
+        </li>
+        <li>
+          <button class="gallery-thumb" type="button" data-full="assets/img/pour.jpeg" data-caption="05:48 — dialling in the house blend.">
+            <img src="assets/img/pour.jpeg" alt="Espresso pouring into a stoneware cup on a dark counter." loading="lazy">
+            <span class="visually-hidden">Open larger image</span>
+          </button>
+        </li>
+        <li>
+          <button class="gallery-thumb" type="button" data-full="assets/img/gim3.jpeg" data-caption="06:10 — the week's retail bags, roast-dated.">
+            <img src="assets/img/gim3.jpeg" alt="Kraft retail bags of coffee stacked on a timber shelf." loading="lazy">
+            <span class="visually-hidden">Open larger image</span>
+          </button>
+        </li>
+        <li>
+          <button class="gallery-thumb" type="button" data-full="assets/img/herooo.jpeg" data-caption="Friday — cupping the incoming Huila lot.">
+            <img src="assets/img/herooo.jpeg" alt="Overhead view of a cupping table with bowls of coffee and scoring sheets." loading="lazy">
+            <span class="visually-hidden">Open larger image</span>
+          </button>
+        </li>
+        <li>
+          <button class="gallery-thumb" type="button" data-full="assets/img/download.jpeg" data-caption="05:55 — five minutes to open.">
+            <img src="assets/img/download.jpeg" alt="The empty communal table at dawn with one warm lamp above it." loading="lazy">
+            <span class="visually-hidden">Open larger image</span>
+          </button>
+        </li>
+        <li>
+          <button class="gallery-thumb" type="button" data-full="assets/img/team2.png" data-caption="06:32 — the sun finally arrives on Illawarra Road.">
+            <img src="assets/img/team2.png" alt="The shopfront on Illawarra Road with early sun down the footpath." loading="lazy">
+            <span class="visually-hidden">Open larger image</span>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" aria-hidden="true">
+    <div class="lightbox__bar">
+      <p class="mono" data-lightbox-count aria-live="polite" style="color: var(--paper); font-size: 0.875rem; margin: 0;"></p>
+      <button class="lightbox__btn" type="button" data-lightbox-close>Close &times;</button>
+    </div>
+    <figure class="lightbox__fig">
+      <img data-lightbox-image src="" alt="">
+    </figure>
+    <div class="lightbox__bottom">
+      <p class="lightbox__caption" data-lightbox-caption></p>
+      <p class="lightbox__nav">
+        <button class="lightbox__btn" type="button" data-lightbox-prev>&larr; Previous</button>
+        <button class="lightbox__btn" type="button" data-lightbox-next>Next &rarr;</button>
+      </p>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer" style="margin-top: 0; padding-top: var(--space-xl); border-top: 1px solid rgba(245,239,228,0.1);">
+        <div class="footer-inner">
+            <div class="footer-grid" style="grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--space-md); margin-bottom: var(--space-xl);">
+                <div class="footer-col">
+                    <h3>Find Us</h3>
+                    <p style="font-family: var(--font-body); font-size: 0.875rem; color: rgba(245,239,228,0.7); line-height: 1.8;">
+                        152 Illawarra Road<br>
+                        Marrickville NSW 2204<br>
+                        (02) 5550 0000<br>
+                        <a href="mailto:hello@bluehour.example.com" style="color: inherit; text-decoration: underline;">hello@bluehour.example.com</a>
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h3>Open</h3>
+                    <p style="font-family: var(--font-body); font-size: 0.875rem; color: rgba(245,239,228,0.7); line-height: 1.8;">
+                        Monday to Friday: 6am - 3pm<br>
+                        Saturday and Sunday: 6:30am - 3pm<br>
+                        Roasting Tue & Thu from 4am
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h3>Follow</h3>
+                    <ul style="font-family: var(--font-body); font-size: 0.875rem; color: rgba(245,239,228,0.7); line-height: 1.8;">
+                        <li><a href="#" style="color: inherit;">Instagram</a></li>
+                        <li><a href="#" style="color: inherit;">Facebook</a></li>
+                        <li><a href="#" style="color: inherit;">Roastery newsletter</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Site</h3>
+                    <ul style="font-family: var(--font-body); font-size: 0.875rem; color: rgba(245,239,228,0.7); line-height: 1.8;">
+                        <li><a href="about.html" style="color: inherit;">Our story</a></li>
+                        <li><a href="menu.html" style="color: inherit;">Menu</a></li>
+                        <li><a href="gallery.html" style="color: inherit;">Gallery</a></li>
+                        <li><a href="reviews.html" style="color: inherit;">Reviews</a></li>
+                        <li><a href="contact.html" style="color: inherit;">Visit us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-meta" style="text-align: left; font-family: var(--font-body); font-size: 0.75rem; color: rgba(245,239,228,0.5); max-width: 50rem; border-top: 1px solid rgba(245,239,228,0.1); padding-top: var(--space-md);">
+                <p style="margin-bottom: var(--space-sm);">Blue Hour Coffee Roasters is a fictional business created for a university assessment (Unit ICT726). It is not a real trading business. The address shown is a real address in Marrickville, but we have no affiliation with the current commercial tenants there. Placeholder contact details use reserved example domains and non-routable numbers.</p>
+                <p>&copy; 2026 Blue Hour Coffee Roasters. All photography is either licensed from Unsplash or generated as placeholder.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Blue Hour Coffee Roasters</title>
+    <meta name="description" content="Espresso, filter, retail beans, sourdough and all-day kitchen.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..700&family=Inter:wght@400;500;600&family=Space+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+</head>
+<body>
+<header class="site-header">
+        <div class="header-inner">
+           <a class="brand" href="index.html" aria-label="Blue Hour Coffee Roasters — home">
+      <svg viewBox="0 0 220 48" width="220" height="48" role="img" aria-hidden="true" focusable="false">
+        <path d="M4 38 C 24 38, 34 30, 46 18 S 64 6, 82 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="82" cy="6" r="4" fill="currentColor"/>
+        <text x="96" y="22" font-family="Fraunces, Georgia, serif" font-size="20" font-weight="600" fill="currentColor">Blue Hour</text>
+        <text x="96" y="39" font-family="Space Mono, monospace" font-size="10" letter-spacing="2" fill="currentColor">COFFEE ROASTERS</text>
+      </svg>
+    </a>
+            <button aria-expanded="false" aria-controls="main-nav" id="nav-toggle" class="nav-toggle">
+                Menu
+            </button>
+            <nav id="main-nav" class="main-nav" aria-label="Main Navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">Our Story</a></li>
+                    <li><a href="menu.html" aria-current="page">Menu</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="reviews.html">Reviews</a></li>
+                    <li><a href="contact.html">Visit Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="section container" aria-labelledby="menu-title">
+            <div class="section-header">
+                <span class="section-label">Kitchen 6am–2:30pm &middot; Coffee 6am–3pm</span>
+                <h1 id="menu-title">The menu</h1>
+                <p>Prices in Australian dollars, including GST. Beans are sold whole or ground to your brewer, and every bag carries its roast date and the curve it was pulled on.</p>
+            </div>
+
+            <div class="menu-controls" data-filters role="group" aria-label="Filter menu by category">
+                <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All</button>
+                <button class="filter-btn" type="button" data-filter="espresso" aria-pressed="false">Espresso bar</button>
+                <button class="filter-btn" type="button" data-filter="filter" aria-pressed="false">Filter &amp; cold</button>
+                <button class="filter-btn" type="button" data-filter="beans" aria-pressed="false">Retail beans</button>
+                <button class="filter-btn" type="button" data-filter="bakery" aria-pressed="false">Bakery</button>
+                <button class="filter-btn" type="button" data-filter="kitchen" aria-pressed="false">Kitchen</button>
+            </div>
+            <p id="filter-status" class="visually-hidden" role="status" aria-live="polite"></p>
+
+            <div class="menu-list">
+                <!-- Espresso -->
+                <div class="menu-group" aria-labelledby="g-espresso">
+                    <h2 id="g-espresso">Espresso bar</h2>
+                    <article class="menu-item" data-category="espresso">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Piccolo</h3><span class="menu-item-price">$4.20</span>
+                        </div>
+                        <p>Ristretto and 60ml of milk in a glass. Our default recommendation on the house blend.</p>
+                    </article>
+                    <article class="menu-item" data-category="espresso">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Flat white</h3><span class="menu-item-price">$5.00</span>
+                        </div>
+                        <p>Regular or large ($5.80). Oat, soy or lactose-free at no extra charge.</p>
+                    </article>
+                    <article class="menu-item" data-category="espresso">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Long black</h3><span class="menu-item-price">$4.60</span>
+                        </div>
+                        <p>Double ristretto over 120ml of water at 88&deg;C. Ask for it on the single origin.</p>
+                    </article>
+                    <article class="menu-item" data-category="espresso">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Magic</h3><span class="menu-item-price">$5.20</span>
+                        </div>
+                        <p>Double ristretto, 160ml, no room for argument.</p>
+                    </article>
+                    <article class="menu-item" data-category="espresso">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Hot chocolate</h3><span class="menu-item-price">$5.40</span>
+                        </div>
+                        <p>Made with 58% Daintree couverture, melted to order, not a powder.</p>
+                    </article>
+                </div>
+
+                <!-- Filter & Cold -->
+                <div class="menu-group" aria-labelledby="g-filter">
+                    <h2 id="g-filter">Filter &amp; cold</h2>
+                    <article class="menu-item" data-category="filter">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Batch brew</h3><span class="menu-item-price">$4.80</span>
+                        </div>
+                        <p>Rotating single origin, ground at 6:00 and again at 10:30. Free refill on the same cup before 8am.</p>
+                    </article>
+                    <article class="menu-item" data-category="filter">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Pour over (V60)</h3><span class="menu-item-price">$7.50</span>
+                        </div>
+                        <p>Five minutes, brewed to a published recipe. Choose any bean on the retail shelf.</p>
+                    </article>
+                    <article class="menu-item" data-category="filter">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Cold brew</h3><span class="menu-item-price">$6.20</span>
+                        </div>
+                        <p>Eighteen hours at 4&deg;C on Sydenham Yards, served over one big cube.</p>
+                    </article>
+                    <article class="menu-item" data-category="filter">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Espresso tonic</h3><span class="menu-item-price">$7.00</span>
+                        </div>
+                        <p>Double ristretto, Indian tonic, a strip of grapefruit peel. Summer only.</p>
+                    </article>
+                </div>
+
+                <!-- Retail beans -->
+                <div class="menu-group" aria-labelledby="g-beans">
+                    <h2 id="g-beans">Retail beans</h2>
+                    <p>Sold in 250g and 1kg kraft bags. The line beside each coffee is its actual roast curve — the shape of the batch, from charge to drop.</p>
+                    <article class="menu-item" data-category="beans">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Sydenham Yards &mdash; Rwanda</h3><span class="menu-item-price">$26.00 / 250g</span>
+                        </div>
+                        <div>
+                            <p style="margin-bottom: var(--space-sm);">Washed Nyamasheke. Nectarine, brown sugar, black tea. Our house filter.</p>
+                            <svg viewBox="0 0 220 60" width="220" height="60" role="img" aria-labelledby="c1-t c1-d" style="width: 220px;">
+                                <title id="c1-t">Light–medium roast curve, City+ profile</title>
+                                <desc id="c1-d">A steep early climb flattening after first crack at nine minutes forty, dropped at eleven twenty. Light to medium roast, City plus profile.</desc>
+                                <line x1="4" y1="54" x2="216" y2="54" stroke="var(--ink)" stroke-width="1"/>
+                                <path class="roast-curve-path" d="M8 46 C 26 52, 44 44, 74 34 S 140 16, 212 10" fill="none" stroke="var(--rust)" stroke-width="2"/>
+                            </svg>
+                        </div>
+                    </article>
+                    <article class="menu-item" data-category="beans">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Illawarra Road &mdash; house blend</h3><span class="menu-item-price">$22.00 / 250g</span>
+                        </div>
+                        <div>
+                            <p style="margin-bottom: var(--space-sm);">70% Huila washed, 30% Sumatra wet-hulled. Milk chocolate, red apple, walnut. Built for milk.</p>
+                            <svg viewBox="0 0 220 60" width="220" height="60" role="img" aria-labelledby="c2-t c2-d" style="width: 220px;">
+                                <title id="c2-t">Medium roast curve, Full City profile</title>
+                                <desc id="c2-d">A steady rise with a longer development after first crack, dropped at twelve minutes ten. Medium roast, Full City profile.</desc>
+                                <line x1="4" y1="54" x2="216" y2="54" stroke="var(--ink)" stroke-width="1"/>
+                                <path class="roast-curve-path" d="M8 48 C 28 52, 48 46, 78 38 S 146 26, 212 20" fill="none" stroke="var(--rust)" stroke-width="2"/>
+                            </svg>
+                        </div>
+                    </article>
+                    <article class="menu-item" data-category="beans">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Night Shift &mdash; Brazil &amp; PNG</h3><span class="menu-item-price">$21.00 / 250g</span>
+                        </div>
+                        <div>
+                            <p style="margin-bottom: var(--space-sm);">Natural Cerrado with a Sigri base. Dark cocoa, molasses, toasted hazelnut. Holds up to a plunger and to sugar.</p>
+                            <svg viewBox="0 0 220 60" width="220" height="60" role="img" aria-labelledby="c3-t c3-d" style="width: 220px;">
+                                <title id="c3-t">Medium–dark roast curve, Vienna profile</title>
+                                <desc id="c3-d">A slower rise held well past first crack into early second crack, dropped at thirteen minutes. Medium to dark roast, Vienna profile.</desc>
+                                <line x1="4" y1="54" x2="216" y2="54" stroke="var(--ink)" stroke-width="1"/>
+                                <path class="roast-curve-path" d="M8 50 C 30 54, 52 50, 84 44 S 150 34, 212 30" fill="none" stroke="var(--rust)" stroke-width="2"/>
+                            </svg>
+                        </div>
+                    </article>
+                    <article class="menu-item" data-category="beans">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Marina &mdash; decaf, Colombia</h3><span class="menu-item-price">$24.00 / 250g</span>
+                        </div>
+                        <div>
+                            <p style="margin-bottom: var(--space-sm);">Sugarcane EA process, Huila. Cherry, cola, cinnamon. Named after a regular who orders it at 6:04 on Wednesdays.</p>
+                            <svg viewBox="0 0 220 60" width="220" height="60" role="img" aria-labelledby="c4-t c4-d" style="width: 220px;">
+                                <title id="c4-t">Light–medium roast curve, City profile</title>
+                                <desc id="c4-d">A brisk climb with a short development, dropped early at ten minutes fifty because decaf beans colour fast. Light to medium roast, City profile.</desc>
+                                <line x1="4" y1="54" x2="216" y2="54" stroke="var(--ink)" stroke-width="1"/>
+                                <path class="roast-curve-path" d="M8 47 C 28 53, 46 45, 76 36 S 144 20, 212 14" fill="none" stroke="var(--rust)" stroke-width="2"/>
+                            </svg>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Bakery -->
+                <div class="menu-group" aria-labelledby="g-bakery">
+                    <h2 id="g-bakery">Bakery</h2>
+                    <article class="menu-item" data-category="bakery">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Country sourdough loaf</h3><span class="menu-item-price">$9.50</span>
+                        </div>
+                        <p>24-hour cold ferment, 12% wholemeal, baked at 5:20am. Half loaves after 11am if any are left.</p>
+                    </article>
+                    <article class="menu-item" data-category="bakery">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Morning bun</h3><span class="menu-item-price">$7.00</span>
+                        </div>
+                        <p>Croissant dough rolled with orange zest and raw sugar, baked in a muffin tin.</p>
+                    </article>
+                    <article class="menu-item" data-category="bakery">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Cardamom scroll</h3><span class="menu-item-price">$7.50</span>
+                        </div>
+                        <p>Hand-ground green cardamom, brushed with a vanilla syrup out of the oven.</p>
+                    </article>
+                    <article class="menu-item" data-category="bakery">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Focaccia, rosemary</h3><span class="menu-item-price">$6.00</span>
+                        </div>
+                        <p>Cut to order from the tray. Vegan.</p>
+                    </article>
+                </div>
+
+                <!-- Kitchen -->
+                <div class="menu-group" aria-labelledby="g-kitchen">
+                    <h2 id="g-kitchen">Kitchen</h2>
+                    <article class="menu-item" data-category="kitchen">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Eggs on sourdough</h3><span class="menu-item-price">$15.00</span>
+                        </div>
+                        <p>Two free-range eggs however you want them, cultured butter, two thick slices.</p>
+                    </article>
+                    <article class="menu-item" data-category="kitchen">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Night shift plate</h3><span class="menu-item-price">$23.00</span>
+                        </div>
+                        <p>Fried eggs, braised beans, smoked shoulder bacon, grilled tomato, toast. Available from 6am, and it is the reason most people are here.</p>
+                    </article>
+                    <article class="menu-item" data-category="kitchen">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Ricotta &amp; honey toast</h3><span class="menu-item-price">$16.50</span>
+                        </div>
+                        <p>Whipped ricotta, Bathurst honeycomb, thyme, toasted walnuts. Vegetarian.</p>
+                    </article>
+                    <article class="menu-item" data-category="kitchen">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Pumpkin &amp; freekeh bowl</h3><span class="menu-item-price">$19.00</span>
+                        </div>
+                        <p>Charred pumpkin, freekeh, preserved lemon, dukkah, herbs. Vegan as served.</p>
+                    </article>
+                    <article class="menu-item" data-category="kitchen">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Toastie of the day</h3><span class="menu-item-price">$14.00</span>
+                        </div>
+                        <p>Written on the board each morning. From 11am until it runs out.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Allergens -->
+        <section class="section section-dark" aria-labelledby="allergens-h">
+            <div class="container">
+                <h2 id="allergens-h">Allergens and dietary notice</h2>
+                <p style="margin-bottom: var(--space-lg); max-width: 45rem;">Please tell the person taking your order about any allergy or intolerance before you pay. We will always tell you honestly if we cannot serve you safely.</p>
+                <dl class="allergens" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: var(--space-md);">
+                    <div>
+                        <dt style="font-family: var(--font-mono); font-weight: 600; font-size: var(--text-small); color: var(--rust); margin-bottom: var(--space-xs); text-transform: uppercase;">Always present in this kitchen</dt>
+                        <dd style="margin: 0; color: rgba(245,239,228,0.8);">Wheat and gluten, milk, eggs, tree nuts, sesame, soy.</dd>
+                    </div>
+                    <div>
+                        <dt style="font-family: var(--font-mono); font-weight: 600; font-size: var(--text-small); color: var(--rust); margin-bottom: var(--space-xs); text-transform: uppercase;">Cross-contact</dt>
+                        <dd style="margin: 0; color: rgba(245,239,228,0.8);">One bench, one oven, one grinder line. We cannot guarantee any dish is free of traces, including the gluten-free bread.</dd>
+                    </div>
+                    <div>
+                        <dt style="font-family: var(--font-mono); font-weight: 600; font-size: var(--text-small); color: var(--rust); margin-bottom: var(--space-xs); text-transform: uppercase;">Milk alternatives</dt>
+                        <dd style="margin: 0; color: rgba(245,239,228,0.8);">Oat (contains gluten), soy, macadamia, lactose-free dairy. No extra charge.</dd>
+                    </div>
+                    <div>
+                        <dt style="font-family: var(--font-mono); font-weight: 600; font-size: var(--text-small); color: var(--rust); margin-bottom: var(--space-xs); text-transform: uppercase;">Vegan and vegetarian</dt>
+                        <dd style="margin: 0; color: rgba(245,239,228,0.8);">Marked in each description. The braised beans are vegan; the bacon is cured on site and is not.</dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+    </main>
+
+<footer class="site-footer" style="margin-top: 0; padding-top: var(--space-xl); border-top: 1px solid rgba(245,239,228,0.1);">
+        <div class="footer-inner">
+            <div class="footer-grid" style="grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--space-md); margin-bottom: var(--space-xl);">
+                <div class="footer-col">
+                    <h3>Find Us</h3>
+                    <p style="font-family: var(--font-body); font-size: 0.875rem; color: rgba(245,239,228,0.7); line-height: 1.8;">
+                        152 Illawarra Road<br>
+                        Marrickville NSW 2204<br>
+                        (02) 5550 0000<br>
+                        <a href="mailto:hello@bluehour.example.com" style="color: inherit; text-decoration: underline;">hello@bluehour.example.com</a>
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h3>Open</h3>
+                    <p style="font-family: var(--font-body); font-size: 0.875rem; color: rgba(245,239,228,0.7); line-height: 1.8;">
+                        Monday to Friday: 6am - 3pm<br>
+                        Saturday and Sunday: 6:30am - 3pm<br>
+                        Roasting Tue & Thu from 4am
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h3>Follow</h3>
+                    <ul style="font-family: var(--font-body); font-size: 0.875rem; color: rgba(245,239,228,0.7); line-height: 1.8;">
+                        <li><a href="#" style="color: inherit;">Instagram</a></li>
+                        <li><a href="#" style="color: inherit;">Facebook</a></li>
+                        <li><a href="#" style="color: inherit;">Roastery newsletter</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Site</h3>
+                    <ul style="font-family: var(--font-body); font-size: 0.875rem; color: rgba(245,239,228,0.7); line-height: 1.8;">
+                        <li><a href="about.html" style="color: inherit;">Our story</a></li>
+                        <li><a href="menu.html" style="color: inherit;">Menu</a></li>
+                        <li><a href="gallery.html" style="color: inherit;">Gallery</a></li>
+                        <li><a href="reviews.html" style="color: inherit;">Reviews</a></li>
+                        <li><a href="contact.html" style="color: inherit;">Visit us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-meta" style="text-align: left; font-family: var(--font-body); font-size: 0.75rem; color: rgba(245,239,228,0.5); max-width: 50rem; border-top: 1px solid rgba(245,239,228,0.1); padding-top: var(--space-md);">
+                <p style="margin-bottom: var(--space-sm);">Blue Hour Coffee Roasters is a fictional business created for a university assessment (Unit ICT726). It is not a real trading business. The address shown is a real address in Marrickville, but we have no affiliation with the current commercial tenants there. Placeholder contact details use reserved example domains and non-routable numbers.</p>
+                <p>&copy; 2026 Blue Hour Coffee Roasters. All photography is either licensed from Unsplash or generated as placeholder.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>

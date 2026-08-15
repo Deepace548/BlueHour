@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" aria-labelledby="mapTitle mapDesc" role="img">
+  <title id="mapTitle">Map to Blue Hour Coffee Roasters</title>
+  <desc id="mapDesc">A simple hand-drawn style map showing the roastery located on Illawarra Road in Marrickville.</desc>
+  <rect width="800" height="400" fill="#F5EFE4"/>
+  <path d="M 100 0 L 100 400 M 300 0 L 300 400 M 500 0 L 500 400 M 700 0 L 700 400 M 0 100 L 800 100 M 0 300 L 800 300" stroke="#1C1712" stroke-width="1" stroke-dasharray="5,5" opacity="0.2"/>
+  <path d="M 200 400 C 250 300, 350 100, 600 0" stroke="#1C1712" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <text x="320" y="240" font-family="Space Mono, monospace" font-size="16" fill="#1C1712" transform="rotate(-30 320 240)">Illawarra Road</text>
+  <circle cx="450" cy="180" r="10" fill="#A8461F"/>
+  <text x="470" y="185" font-family="Inter, sans-serif" font-size="18" font-weight="600" fill="#1C1712">Blue Hour Roasters</text>
+</svg>

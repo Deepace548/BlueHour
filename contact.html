@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blue Hour Coffee Roasters - Visit Us</title>
+    <meta name="description" content="Find our Marrickville roastery or get in touch with our team.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..700&family=Inter:wght@400;500;600&family=Space+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+                       <a class="brand" href="index.html" aria-label="Blue Hour Coffee Roasters — home">
+      <svg viewBox="0 0 220 48" width="220" height="48" role="img" aria-hidden="true" focusable="false">
+        <path d="M4 38 C 24 38, 34 30, 46 18 S 64 6, 82 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="82" cy="6" r="4" fill="currentColor"/>
+        <text x="96" y="22" font-family="Fraunces, Georgia, serif" font-size="20" font-weight="600" fill="currentColor">Blue Hour</text>
+        <text x="96" y="39" font-family="Space Mono, monospace" font-size="10" letter-spacing="2" fill="currentColor">COFFEE ROASTERS</text>
+      </svg>
+    </a>
+            <button aria-expanded="false" aria-controls="main-nav" id="nav-toggle" class="nav-toggle">
+                Menu
+            </button>
+            <nav id="main-nav" class="main-nav" aria-label="Main Navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">Our Story</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="reviews.html">Reviews</a></li>
+                    <li><a href="contact.html" aria-current="page">Visit Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="section container">
+            <h1>Visit Us</h1>
+            <div class="contact-grid">
+                
+                <div class="contact-info">
+                    <p>We roast and bake fresh every morning. Come down and see the 12kg drum in action, grab a coffee, or pick up beans for home.</p>
+                    
+                    <dl>
+                        <dt>Address</dt>
+                        <dd>Illawarra Road, Marrickville, NSW 2204</dd>
+                        
+                        <dt>Hours</dt>
+                        <dd>Monday - Sunday: 6:00am - 3:00pm</dd>
+                        
+                        <dt>Email</dt>
+                        <dd><a href="mailto:hello@bluehour.example.com">hello@bluehour.example.com</a></dd>
+                        
+                        <dt>Wholesale</dt>
+                        <dd><a href="mailto:wholesale@bluehour.example.com">wholesale@bluehour.example.com</a></dd>
+                        
+                        <dt>Social</dt>
+                        <dd>
+                            <a href="#">Instagram</a> | <a href="#">Facebook</a>
+                        </dd>
+                    </dl>
+
+                    <div class="map-container">
+                        <!-- Include SVG map -->
+                        <img src="assets/img/map.svg" alt="Hand-drawn map to our roastery on Illawarra Road">
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <h2>Get in Touch</h2>
+                    <p>For wholesale inquiries, events, or feedback, please use the form below.</p>
+                    
+                    <div id="error-summary" class="form-error-summary" tabindex="-1" role="alert">
+                        <h3 style="font-size: 1rem; margin-bottom: 0.5rem; color: var(--rust);">Please correct the following errors:</h3>
+                        <ul id="error-list"></ul>
+                    </div>
+
+                    <div id="form-success" class="form-success" role="status">
+                        <h3>Thank you for your enquiry!</h3>
+                        <p>We've received your message and our team will get back to you shortly.</p>
+                    </div>
+
+                    <form id="contact-form" class="contact-form" novalidate>
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-md);">
+                            <div class="form-group">
+                                <label for="fname">First Name *</label>
+                                <input type="text" id="fname" name="fname" required aria-required="true">
+                                <span class="error-message" id="fname-error">First name is required.</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="lname">Last Name *</label>
+                                <input type="text" id="lname" name="lname" required aria-required="true">
+                                <span class="error-message" id="lname-error">Last name is required.</span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required aria-required="true">
+                            <span class="error-message" id="email-error">Please enter a valid email address.</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="enquiry">Enquiry Type *</label>
+                            <select id="enquiry" name="enquiry" required aria-required="true">
+                                <option value="">Select an option...</option>
+                                <option value="wholesale">Wholesale</option>
+                                <option value="retail">Retail Beans</option>
+                                <option value="feedback">General Feedback</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <span class="error-message" id="enquiry-error">Please select an enquiry type.</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" required aria-required="true"></textarea>
+                            <span class="error-message" id="message-error">A message is required.</span>
+                        </div>
+
+                        <div class="form-group" style="flex-direction: row; align-items: baseline;">
+                            <input type="checkbox" id="newsletter" name="newsletter" style="width: auto;">
+                            <label for="newsletter" style="font-weight: 400;">Subscribe to our newsletter for seasonal roast updates.</label>
+                        </div>
+
+                        <div class="form-group" style="flex-direction: row; align-items: baseline;">
+                            <input type="checkbox" id="privacy" name="privacy" required aria-required="true" style="width: auto;">
+                            <label for="privacy" style="font-weight: 400;">I agree to the privacy policy. (Required) *</label>
+                        </div>
+                        <span class="error-message" id="privacy-error">You must agree to the privacy policy.</span>
+                        
+                        <p style="font-size: var(--text-small); color: rgba(28, 23, 18, 0.6);">Privacy Notice: Your data will not be transmitted, stored, or processed. This form is a client-side demonstration only.</p>
+
+                        <button type="submit" class="btn" id="submit-btn">Send Enquiry</button>
+                    </form>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" style="margin-top: 0; padding-top: var(--space-xl); border-top: 1px solid rgba(245,239,228,0.1);">
+        <div class="footer-inner">
+            <div class="footer-grid" style="grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--space-md); margin-bottom: var(--space-xl);">
+                <div class="footer-col">
+                    <h3>Find Us</h3>
+                    <p style="font-family: var(--font-body); font-size: 0.875rem; color: rgba(245,239,228,0.7); line-height: 1.8;">
+                        152 Illawarra Road<br>
+                        Marrickville NSW 2204<br>
+                        (02) 5550 0000<br>
+                        <a href="mailto:hello@bluehour.example.com" style="color: inherit; text-decoration: underline;">hello@bluehour.example.com</a>
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h3>Open</h3>
+                    <p style="font-family: var(--font-body); font-size: 0.875rem; color: rgba(245,239,228,0.7); line-height: 1.8;">
+                        Monday to Friday: 6am - 3pm<br>
+                        Saturday and Sunday: 6:30am - 3pm<br>
+                        Roasting Tue & Thu from 4am
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h3>Follow</h3>
+                    <ul style="font-family: var(--font-body); font-size: 0.875rem; color: rgba(245,239,228,0.7); line-height: 1.8;">
+                        <li><a href="#" style="color: inherit;">Instagram</a></li>
+                        <li><a href="#" style="color: inherit;">Facebook</a></li>
+                        <li><a href="#" style="color: inherit;">Roastery newsletter</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Site</h3>
+                    <ul style="font-family: var(--font-body); font-size: 0.875rem; color: rgba(245,239,228,0.7); line-height: 1.8;">
+                        <li><a href="about.html" style="color: inherit;">Our story</a></li>
+                        <li><a href="menu.html" style="color: inherit;">Menu</a></li>
+                        <li><a href="gallery.html" style="color: inherit;">Gallery</a></li>
+                        <li><a href="reviews.html" style="color: inherit;">Reviews</a></li>
+                        <li><a href="contact.html" style="color: inherit;">Visit us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-meta" style="text-align: left; font-family: var(--font-body); font-size: 0.75rem; color: rgba(245,239,228,0.5); max-width: 50rem; border-top: 1px solid rgba(245,239,228,0.1); padding-top: var(--space-md);">
+                <p style="margin-bottom: var(--space-sm);">Blue Hour Coffee Roasters is a fictional business created for a university assessment (Unit ICT726). It is not a real trading business. The address shown is a real address in Marrickville, but we have no affiliation with the current commercial tenants there. Placeholder contact details use reserved example domains and non-routable numbers.</p>
+                <p>&copy; 2026 Blue Hour Coffee Roasters. All photography is either licensed from Unsplash or generated as placeholder.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>

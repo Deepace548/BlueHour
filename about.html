@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blue Hour Coffee Roasters - Our Story</title>
+    <meta name="description" content="Discover the story behind Blue Hour Coffee Roasters and our sourcing philosophy.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..700&family=Inter:wght@400;500;600&family=Space+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+                       <a class="brand" href="index.html" aria-label="Blue Hour Coffee Roasters — home">
+      <svg viewBox="0 0 220 48" width="220" height="48" role="img" aria-hidden="true" focusable="false">
+        <path d="M4 38 C 24 38, 34 30, 46 18 S 64 6, 82 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="82" cy="6" r="4" fill="currentColor"/>
+        <text x="96" y="22" font-family="Fraunces, Georgia, serif" font-size="20" font-weight="600" fill="currentColor">Blue Hour</text>
+        <text x="96" y="39" font-family="Space Mono, monospace" font-size="10" letter-spacing="2" fill="currentColor">COFFEE ROASTERS</text>
+      </svg>
+    </a>
+            <button aria-expanded="false" aria-controls="main-nav" id="nav-toggle" class="nav-toggle">
+                Menu
+            </button>
+            <nav id="main-nav" class="main-nav" aria-label="Main Navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html" aria-current="page">Our Story</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="reviews.html">Reviews</a></li>
+                    <li><a href="contact.html">Visit Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="section container">
+            <h1>Our Story</h1>
+            <div class="about-columns">
+                <p>The name "Blue Hour" refers to the twilight period before sunrise, a time when the sky turns a deep, saturated dusk. It's during these quiet, early hours that the real work happens in our roastery. Long before the first customer walks through the door, the drum is turning, the sourdough is proving, and the space is filled with the scent of caramelising sugars.</p>
+                <p>Founded by a group of industry veterans tired of the standard cafe template, Blue Hour was built as a working roastery first and a cafe second. We believe in transparency, rigorous quality control, and serving the early-shift workers and local residents of Marrickville who appreciate a perfectly dialed-in espresso at 6am.</p>
+            </div>
+        </section>
+
+        <!-- Sourcing Policy (Dark Section) -->
+        <section class="sourcing-policy">
+            <div class="container">
+                <h2>Sourcing Philosophy</h2>
+                <p>We pay premiums for quality. Every coffee we roast is fully traceable, bought through direct relationships or trusted import partners who guarantee fair farm-gate pricing. We don't blend away imperfections; we roast to highlight the specific terroir of each lot.</p>
+            </div>
+        </section>
+
+        <!-- Timeline with roast curve visual language -->
+        <section class="section container">
+            <h2>Timeline</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <span class="timeline-date">August 2022</span>
+                    <p>Signed the lease on a former mechanic's workshop on Illawarra Road.</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-date">November 2022</span>
+                    <p>The 12kg drum roaster arrives and the first test batches are dropped.</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-date">February 2023</span>
+                    <p>Doors open to the public. The kitchen serves its first plates.</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-date">Present</span>
+                    <p>Roasting 400kg a week and serving Marrickville's early risers.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Profiles -->
+        <section class="section container">
+            <h2>The Team</h2>
+            <div class="team-grid">
+                <article class="team-member">
+                    <img src="assets/img/team1.jpg" alt="Portrait of Sarah Jenkins, Head Roaster">
+                    <h3>Sarah Jenkins</h3>
+                    <p style="font-family: var(--font-mono); font-size: var(--text-small);">Head Roaster</p>
+                </article>
+                <article class="team-member">
+                    <img src="assets/img/team2.png" alt="Portrait of David Chen, Head Chef">
+                    <h3>David Chen</h3>
+                    <p style="font-family: var(--font-mono); font-size: var(--text-small);">Head Chef</p>
+                </article>
+                <article class="team-member">
+                    <img src="assets/img/team3.jpeg" alt="Portrait of Emma Lewis, Green Buyer">
+                    <h3>Emma Lewis</h3>
+                    <p style="font-family: var(--font-mono); font-size: var(--text-small);">Green Buyer</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" style="margin-top: 0; padding-top: var(--space-xl); border-top: 1px solid rgba(245,239,228,0.1);">
+        <div class="footer-inner">
+            <div class="footer-grid" style="grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--space-md); margin-bottom: var(--space-xl);">
+                <div class="footer-col">
+                    <h3>Find Us</h3>
+                    <p style="font-family: var(--font-body); font-size: 0.875rem; color: rgba(245,239,228,0.7); line-height: 1.8;">
+                        152 Illawarra Road<br>
+                        Marrickville NSW 2204<br>
+                        (02) 5550 0000<br>
+                        <a href="mailto:hello@bluehour.example.com" style="color: inherit; text-decoration: underline;">hello@bluehour.example.com</a>
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h3>Open</h3>
+                    <p style="font-family: var(--font-body); font-size: 0.875rem; color: rgba(245,239,228,0.7); line-height: 1.8;">
+                        Monday to Friday: 6am - 3pm<br>
+                        Saturday and Sunday: 6:30am - 3pm<br>
+                        Roasting Tue & Thu from 4am
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h3>Follow</h3>
+                    <ul style="font-family: var(--font-body); font-size: 0.875rem; color: rgba(245,239,228,0.7); line-height: 1.8;">
+                        <li><a href="#" style="color: inherit;">Instagram</a></li>
+                        <li><a href="#" style="color: inherit;">Facebook</a></li>
+                        <li><a href="#" style="color: inherit;">Roastery newsletter</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Site</h3>
+                    <ul style="font-family: var(--font-body); font-size: 0.875rem; color: rgba(245,239,228,0.7); line-height: 1.8;">
+                        <li><a href="about.html" style="color: inherit;">Our story</a></li>
+                        <li><a href="menu.html" style="color: inherit;">Menu</a></li>
+                        <li><a href="gallery.html" style="color: inherit;">Gallery</a></li>
+                        <li><a href="reviews.html" style="color: inherit;">Reviews</a></li>
+                        <li><a href="contact.html" style="color: inherit;">Visit us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-meta" style="text-align: left; font-family: var(--font-body); font-size: 0.75rem; color: rgba(245,239,228,0.5); max-width: 50rem; border-top: 1px solid rgba(245,239,228,0.1); padding-top: var(--space-md);">
+                <p style="margin-bottom: var(--space-sm);">Blue Hour Coffee Roasters is a fictional business created for a university assessment (Unit ICT726). It is not a real trading business. The address shown is a real address in Marrickville, but we have no affiliation with the current commercial tenants there. Placeholder contact details use reserved example domains and non-routable numbers.</p>
+                <p>&copy; 2026 Blue Hour Coffee Roasters. All photography is either licensed from Unsplash or generated as placeholder.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>
