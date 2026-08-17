@@ -38,3 +38,4 @@ Since this is a fully static site with no build steps or dependencies:
 1. Clone or download the repository.
 2. Open `index.html` in any modern web browser to view the site locally.
 3. For deployment, simply upload the directory to any static hosting service (e.g., GitHub Pages, Netlify, Vercel).
+# BlueHour
